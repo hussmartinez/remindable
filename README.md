@@ -20,8 +20,8 @@ Spanish, English and Arabic (RTL), and users can practise in several languages a
 ```bash
 npm ci
 npm run web        # browser / PWA
-npm run android    # Expo Go or dev build
-npm run ios
+npm run android    # development build (needs the Android SDK and JDK 17)
+npm run ios        # development build (needs Xcode)
 npm test           # engine + content tests
 npm run typecheck
 npx expo lint
